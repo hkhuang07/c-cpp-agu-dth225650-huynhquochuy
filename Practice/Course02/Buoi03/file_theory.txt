@@ -1,0 +1,24 @@
+/*
+    FILE *fp;
+    fp = "<path>";
+
+    at : attend text (continue write file)
+    wt : write text  (overwrite file)
+    rt : read text
+    ab : attend binary (continue write file)
+    wb : write binary  (overwrite file)
+    rb : read binary
+
+    #Open file
+    fp = fopen("fileName","read/writemode");
+
+    #Write file
+    fprintf(fp,"printf instruction",variable);
+
+    #read file
+    fscanf(fp,"read instruction",&variable);
+    
+    #close file
+    fclose(fp);
+
+*/
